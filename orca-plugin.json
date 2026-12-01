@@ -1,0 +1,23 @@
+{
+  "manifestVersion": 2,
+  "id": "grok-account-panel",
+  "name": "Grok 双账号",
+  "version": "0.1.0",
+  "description": "在同一侧栏查看两套 Grok 登录的周额度快照。",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "sandboxed-ui",
+  "pluginApi": 1,
+  "contributes": {
+    "panels": [
+      {
+        "id": "grok-account-panel",
+        "title": "Grok 双账号",
+        "icon": "gauge",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  }
+}
